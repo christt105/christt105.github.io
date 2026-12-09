@@ -1,7 +1,7 @@
 ---
 title: "In search of the ultimate media tracker: metrack"
 description: "I rewrote my Media Tracker once again, this time as a service of my own: metrack. A web app on Cloudflare with a connector at home that syncs with Jellyfin and Steam, alerts me about releases and publishes everything I watch, play and read."
-date: 2026-12-07
+date: 2026-12-09
 image: cover-en.jpg
 keywords:
   - metrack
@@ -16,7 +16,6 @@ keywords:
   - Open source
 readingTime: true
 comments: true
-draft: true
 categories:
   - Media Tracker
 tags:

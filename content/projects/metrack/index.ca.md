@@ -4,13 +4,14 @@ title: "metrack"
 image: cover.webp
 banner: banner.webp
 description: "Tracker de pel·lícules, sèries, videojocs i llibres: una web a Cloudflare amb un connector a casa que se sincronitza amb Jellyfin i Steam, avisa de les estrenes i publica la teva biblioteca."
-tags: ["eina", "typescript", "vue", "cloudflare", "jellyfin", "docker", "web"]
+tags: ["Media Tracker", "Self-hosted", "Cloudflare", "Jellyfin", "Tracking", "TypeScript", "Vue"]
 filters: ["tool", "docker", "web"]
 repo: "christt105/metrack"
 githubDownload: false
 page: "https://metrack.hakulino.dpdns.org/u/christt105/"
-weight: 240
-draft: true
+weight: 20
+categories:
+  - Media Tracker
 ---
 
 `metrack` és un tracker de pel·lícules, sèries, videojocs i llibres, successor del [Media Tracker](/ca/projects/mediatracker/). És una web instal·lable al mòbil on apuntes el que veus, jugues o llegeixes, amb el seu estat, dates, nota i ressenya, i una pàgina pública per usuari que ho ensenya al moment. És de codi obert amb llicència MIT i funciona a Cloudflare (un Worker amb D1 i R2) o autoallotjat en un sol contenidor de Docker amb SQLite.

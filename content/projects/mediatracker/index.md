@@ -17,7 +17,7 @@ filters: ["tool"]
 repo: "christt105/MediaTracker"
 githubDownload: false
 page: "https://christt105.github.io/MediaTracker/"
-weight: 90
+weight: 21
 ---
 
 Media Tracker is a personal collection of movies, series, and games that I have consumed. It serves as a digital log to track and review my entertainment history.

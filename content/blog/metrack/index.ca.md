@@ -1,7 +1,7 @@
 ---
 title: "A la recerca del registre multimèdia definitiu: metrack"
 description: "He tornat a reescriure el meu Media Tracker, aquesta vegada com un servei propi: metrack. Una web a Cloudflare amb un connector a casa que se sincronitza amb Jellyfin i Steam, avisa de les estrenes i publica tot el que veig, jugo i llegeixo."
-date: 2026-12-07
+date: 2026-12-09
 image: cover.jpg
 keywords:
   - metrack
@@ -16,7 +16,6 @@ keywords:
   - Open source
 readingTime: true
 comments: true
-draft: true
 categories:
   - Media Tracker
 tags:
