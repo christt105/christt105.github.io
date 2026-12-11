@@ -1,9 +1,15 @@
+{{- /*
+Params:
+    src: base filename (without extension) of a page resource, expects
+         "<src>.webm" and/or "<src>.mp4" siblings (also accepted positionally)
+    alt: accessible description, used as aria-label
+*/ -}}
 {{- $name := .Get "src" | default (.Get 0) -}}
 {{- $alt := .Get "alt" -}}
 {{- $webm := .Page.Resources.GetMatch (printf "%s.webm" $name) -}}
 {{- $mp4 := .Page.Resources.GetMatch (printf "%s.mp4" $name) -}}
 <div class="video-wrapper">
-  <video autoplay loop muted playsinline{{ with $alt }} aria-label="{{ . }}"{{ end }}>
+  <video autoplay loop muted playsinline preload="metadata"{{ with $alt }} aria-label="{{ . }}"{{ end }} style="max-width: 100%; height: auto; display: block;">
     {{ with $webm }}<source src="{{ .RelPermalink }}" type="video/webm">{{ end }}
     {{ with $mp4 }}<source src="{{ .RelPermalink }}" type="video/mp4">{{ end }}
   </video>
