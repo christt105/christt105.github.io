@@ -48,6 +48,8 @@ Després vaig obrir el capçal. El mitjó de silicona del bloc calefactor estava
 
 Vaig canviar el tub i el broquet per uns de nous i vaig netejar el hotend per dins abans de tornar-lo a muntar.
 
+![El bloc calefactor vist des de sota, sense el broquet](heater-block-no-nozzle.jpg)
+
 ![El hotend muntat de nou amb el tub PTFE blau i el broquet nou](hotend-new-ptfe.jpg)
 
 La mateixa torre de retracció, just després: dos o tres fils i la base neta. Victoria Royale.

@@ -48,6 +48,8 @@ Luego abrí el cabezal. El calcetín de silicona del bloque calefactor estaba ag
 
 Cambié el tubo y la boquilla por unos nuevos y limpié el hotend por dentro antes de volver a montarlo.
 
+![El bloque calefactor visto desde abajo, sin la boquilla](heater-block-no-nozzle.jpg)
+
 ![El hotend montado de nuevo con el tubo PTFE azul y la boquilla nueva](hotend-new-ptfe.jpg)
 
 La misma torre de retracción, justo después: dos o tres hebras y la base limpia. Victoria Royale.

@@ -48,6 +48,8 @@ Then I opened up the print head. The silicone sock on the heater block was crack
 
 I replaced the tube and the nozzle with new ones and cleaned the inside of the hotend before putting it back together.
 
+![The heater block seen from below, with the nozzle removed](heater-block-no-nozzle.jpg)
+
 ![The hotend reassembled with the blue PTFE tube and the new nozzle](hotend-new-ptfe.jpg)
 
 The same retraction tower, right after: two or three strands and a clean base. Victory Royale.
