@@ -16,7 +16,7 @@ readingTime: true
 comments: true
 draft: false
 categories:
-  - Godosters
+  - Kipukit
 tags:
   - godot
   - devlog
@@ -24,6 +24,8 @@ tags:
   - shaders
   - pokémon
 ---
+*Godosters is now called Kipukit; I explain the change in [Godosters is now Kipukit](/blog/godosters-is-now-kipukit/).*
+
 Hello again! Today I bring you a pretty technical and slightly nerdy topic, but one I've been wanting to investigate for a long time. If you've ever played Pokémon from Ruby, Sapphire, or Emerald onwards, you've definitely come across Spinda, the panda Pokémon with infinite patterns.
 
 The truth is that this pocket monster is an absolute technical nightmare for any developer trying to make a fangame or clone. At the same time, I think it's a very interesting mechanic that enriches the world of these creatures. Today we're going to dissect how it works internally in the original games, how it has been solved in other tools, and finally, how I implemented it in Godosters.

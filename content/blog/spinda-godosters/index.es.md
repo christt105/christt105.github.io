@@ -16,7 +16,7 @@ readingTime: true
 comments: true
 draft: false
 categories:
-  - Godosters
+  - Kipukit
 tags:
   - godot
   - devlog
@@ -24,6 +24,8 @@ tags:
   - shaders
   - pokémon
 ---
+*Godosters ahora se llama Kipukit; te cuento el cambio en [Godosters ahora es Kipukit](/es/blog/godosters-is-now-kipukit/).*
+
 Hola de nuevo. Hoy os traigo un tema bastante técnico y un poco friki, pero que llevaba mucho tiempo queriendo investigar. Si alguna vez habéis jugado a Pokémon a partir de Rubí, Zafiro o Esmeralda, seguro que os habéis cruzado con Spinda, el Pokémon panda de los patrones infinitos.
 
 La verdad es que este monstruo de bolsillo es una auténtica pesadilla a nivel técnico para cualquier desarrollador que intente hacer un fangame o clon. De la misma manera me parece una mecánica muy interesante que enriquece el mundo de estas criaturas. Hoy vamos a destripar cómo funciona internamente en los juegos originales, cómo lo han resuelto en otras herramientas y, finalmente, cómo lo he implementado yo en Godosters.

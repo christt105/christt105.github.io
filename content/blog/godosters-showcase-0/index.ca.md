@@ -9,11 +9,12 @@ readingTime: true
 license:
 comments: true  
 categories:  
-  - Godosters  
+  - Kipukit  
 tags:  
   - godot
   - devlog  
 ---
+*Godosters ara es diu Kipukit; t'explico el canvi a [Godosters ara és Kipukit](/ca/blog/godosters-is-now-kipukit/).*
 
 Hola! En aquesta entrada vull explicar breument l’estat actual del projecte en què he estat treballant: **Godosters**.
 

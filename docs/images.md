@@ -63,9 +63,8 @@ Most posts: don't. One landscape `image` (a photo, a screenshot, ~3:2 to
 16:9) already works fine as both `image` and, by fallback, `banner`.
 
 Only add a real `banner` when the actual asset is square or portrait —
-typically a project logo. `content/projects/godosters/banner.png` and
-`content/projects/elit3d/banner.png` are the current examples: since neither
-project has real banner art, those are auto-generated placeholders (flat
-`#1e1e1e` background matching the site's dark theme, logo centered at
-40–55% of the canvas height) rather than a hand-made design — swap them for
-real artwork if that ever exists.
+typically a project logo. `content/projects/kipukit/banner.png` and
+`content/projects/elit3d/banner.png` are the current examples: generated
+rather than hand-made, on a background in the project's brand colour, with
+the logo large on the left and the name and tagline on the right, kept inside
+the middle band so the crops above never cut them.

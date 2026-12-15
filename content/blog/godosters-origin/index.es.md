@@ -7,13 +7,14 @@ keywords: ["godot", "game dev", "pokémon", "devlog", "unity", "c++", "lua"]
 readingTime: true
 comments: true
 categories:
-    - Godosters
+    - Kipukit
 tags:
     - godot
     - devlog
     - proyectos
     - historia
 ---
+*Godosters ahora se llama Kipukit; te cuento el cambio en [Godosters ahora es Kipukit](/es/blog/godosters-is-now-kipukit/).*
 
 Hola otra vez más. Esta vez voy a hacer un repaso de la trayectoria que ha tenido Godosters, desde su origen hasta ahora.
 

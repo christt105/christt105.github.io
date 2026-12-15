@@ -9,11 +9,12 @@ readingTime: true
 license:
 comments: true
 categories:
-  - Godosters
+  - Kipukit
 tags:
   - godot
   - devlog
 ---
+*Godosters is now called Kipukit; I explain the change in [Godosters is now Kipukit](/blog/godosters-is-now-kipukit/).*
 
 Hi! In this post, I’m going to briefly explain the current state of the project I’ve been working on: **Godosters**.
 
